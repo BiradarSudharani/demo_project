@@ -7,7 +7,7 @@ function showMessage() {
 }
 
 // Display a welcome message in the console
-console.log("Welcome to My First demo Project!");
+console.log("Welcome to My First Web Project!");
 
 // Simple addition
 let num1 = 10;
