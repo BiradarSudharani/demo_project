@@ -1,0 +1,59 @@
+
+/* Basic Page Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5fa;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Header Styling */
+header {
+    background-color: #263b80;
+    color: white;
+    padding: 25px;
+}
+
+/* Main Content */
+main {
+    background-color: white;
+    width: 70%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Heading */
+h2 {
+    color: #263b80;
+}
+
+/* List */
+ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+/* Button */
+button {
+    background-color: #263b80;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #405fc0;
+}
+
+/* Footer */
+footer {
+    background-color: #263b80;
+    color: white;
+    padding: 15px;
+}
