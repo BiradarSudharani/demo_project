@@ -48,7 +48,7 @@ button {
 }
 
 button:hover {
-    background-color: #c04068;
+    background-color: hsl(259, 50%, 50%);
 }
 
 /* Footer */
